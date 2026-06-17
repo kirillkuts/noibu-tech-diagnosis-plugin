@@ -1,0 +1,9 @@
+{
+  "name": "noibu-tech-diagnosis",
+  "version": "0.1.0",
+  "description": "Two-agent issue-solver (tech-issue-finder + tech-issue-solver) plus the tech-diagnosis skill, backed by the Noibu MCP server.",
+  "author": {
+    "name": "Kiril Kuts",
+    "url": "https://noibu.com"
+  }
+}

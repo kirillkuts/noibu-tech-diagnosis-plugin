@@ -1,0 +1,14 @@
+{
+  "name": "noibu-dev",
+  "owner": {
+    "name": "Kiril Kuts",
+    "email": "kirill.kuts@noibu.com"
+  },
+  "plugins": [
+    {
+      "name": "noibu-tech-diagnosis",
+      "source": "./src",
+      "description": "Two-agent issue-solver for Noibu-monitored stores: tech-issue-finder surfaces the top issues, tech-issue-solver diagnoses and fixes them. Includes the tech-diagnosis skill."
+    }
+  ]
+}
